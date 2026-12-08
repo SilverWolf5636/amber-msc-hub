@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "source": "https://www.mdsci.org/whats-happening/events/",
  "note": "Names, dates and times come from mdsci.org. Check before relying.",
  "events": [
@@ -79,6 +79,18 @@
    "last": "2027-01-22",
    "days": [
     "2027-01-22"
+   ]
+  },
+  {
+   "title": "Grown Up Field Trip: Cupid\u2019s Lab",
+   "url": "https://www.mdsci.org/events/cupids-lab/",
+   "type": "Adult",
+   "dates": "Feb. 12",
+   "times": "7-9pm",
+   "first": "2027-02-12",
+   "last": "2027-02-12",
+   "days": [
+    "2027-02-12"
    ]
   }
  ]
