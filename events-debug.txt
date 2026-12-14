@@ -1,20 +1,14 @@
-Events robot debug, 2026-12-12
-page bytes: 204693
+Events robot debug, 2026-12-13
+page bytes: 204565
 section markers: ['id="upcoming-adult-event"', 'id="upcoming-special-event"']
 event links: 22
-events kept: 6
+events kept: 4
 --- parsed ---
-{"title": "Glass Art: Sea Glass Tree", "url": "https://www.mdsci.org/events/glass-art-sea-glass-tree/", "type": "Special", "dates": "Dec. 13", "times": "1-4pm", "first": "2026-12-13", "last": "2026-12-13", "days": ["2026-12-13"]}
-{"title": "Toddler & Me: Cleaning Helpers", "url": "https://www.mdsci.org/events/toddlerandme-cleaning-helpers/", "type": "Special", "dates": "Dec. 13", "times": "10:15am-12:15pm", "first": "2026-12-13", "last": "2026-12-13", "days": ["2026-12-13"]}
-{"title": "Snow Days", "url": "https://www.mdsci.org/events/snow-days/", "type": "Special", "dates": "Dec. 24, 26, 27, 28, 29", "times": "", "first": "2026-12-24", "last": "2026-12-29", "days": ["2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"]}
+{"title": "Snow Days", "url": "https://www.mdsci.org/events/snow-days/", "type": "Special", "dates": "Dec. 24, 26, 27, 28, 29, 30", "times": "", "first": "2026-12-24", "last": "2026-12-30", "days": ["2026-12-24", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30"]}
 {"title": "Liquid Nitrogen Frozen Cocoa", "url": "https://www.mdsci.org/events/frozen-cocoa/", "type": "Special", "dates": "Dec. 27, 28, 29", "times": "12pm and 1pm", "first": "2026-12-27", "last": "2026-12-29", "days": ["2026-12-27", "2026-12-28", "2026-12-29"]}
 {"title": "Grown Up Field Trip: Game On", "url": "https://www.mdsci.org/events/grown-up-field-trip-game-on/", "type": "Adult", "dates": "Jan. 22", "times": "7-10pm", "first": "2027-01-22", "last": "2027-01-22", "days": ["2027-01-22"]}
 {"title": "Grown Up Field Trip: Cupid\u2019s Lab", "url": "https://www.mdsci.org/events/cupids-lab/", "type": "Adult", "dates": "Feb. 12", "times": "7-9pm", "first": "2027-02-12", "last": "2027-02-12", "days": ["2027-02-12"]}
 --- what the robot read (page text order, first 120 pieces from the first event link) ---
-ev | toddlerandme-cleaning-helpers | Toddler & Me: Cleaning Helpers
-txt | Dec. 13 , 10:15am-12:15pm Join Us For A Special Event
-ev | glass-art-sea-glass-tree | Glass Art: Sea Glass Tree
-txt | Dec. 13 , 1-4pm Join Us For A Special Event
 ev | snow-days | Snow Days
 txt | Dec. 24 Join Us For A Special Event
 ev | snow-days | Snow Days
@@ -26,7 +20,11 @@ txt | Dec. 27 , 12pm Join Us For A Special Event
 ev | frozen-cocoa | Liquid Nitrogen Frozen Cocoa
 txt | Dec. 27 , 1pm Join Us For A Special Event
 ev | snow-days | Snow Days
-txt | Dec. 28 Next Previous Daily Programming Loading No Daily Programming Found Planetarium Showings Loading No Planetarium Showings Found IMAX Showings Additional C
+txt | Dec. 28 Join Us For A Special Event
+ev | frozen-cocoa | Liquid Nitrogen Frozen Cocoa
+txt | Dec. 28 , 12pm Join Us For A Special Event
+ev | frozen-cocoa | Liquid Nitrogen Frozen Cocoa
+txt | Dec. 28 , 1pm Next Previous Daily Programming Loading No Daily Programming Found Planetarium Showings Loading No Planetarium Showings Found IMAX Showings Additi
 sec | Adult
 txt | Adult Events Cheers To Staying Curious Next Event Previous Event
 ev | grown-up-field-trip-game-on | Grown Up Field Trip: Game On
@@ -35,10 +33,6 @@ ev | cupids-lab | Grown Up Field Trip: Cupid’s Lab
 txt | Feb. 12 , 7-9pm <section
 sec | Special
 txt | Special Events Unique Activities To Spark Curiosity Next Event Previous Event
-ev | toddlerandme-cleaning-helpers | Toddler & Me: Cleaning Helpers
-txt | Dec. 13 , 10:15am-12:15pm
-ev | glass-art-sea-glass-tree | Glass Art: Sea Glass Tree
-txt | Dec. 13 , 1-4pm
 ev | snow-days | Snow Days
 txt | Dec. 24
 ev | snow-days | Snow Days
@@ -58,4 +52,8 @@ txt | Dec. 28 , 1pm
 ev | snow-days | Snow Days
 txt | Dec. 29
 ev | frozen-cocoa | Liquid Nitrogen Frozen Cocoa
-txt | Dec. 29 , 12pm Stay Connected & Up To Date Signup For Our Emails Follow Us Facebook YouTube Instagram TikTok Maryland Science Center Conveniently located at Bal
+txt | Dec. 29 , 12pm
+ev | frozen-cocoa | Liquid Nitrogen Frozen Cocoa
+txt | Dec. 29 , 1pm
+ev | snow-days | Snow Days
+txt | Dec. 30 Stay Connected & Up To Date Signup For Our Emails Follow Us Facebook YouTube Instagram TikTok Maryland Science Center Conveniently located at Baltimore'

@@ -1,46 +1,23 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "source": "https://www.mdsci.org/whats-happening/events/",
  "note": "Names, dates and times come from mdsci.org. Check before relying.",
  "events": [
   {
-   "title": "Glass Art: Sea Glass Tree",
-   "url": "https://www.mdsci.org/events/glass-art-sea-glass-tree/",
-   "type": "Special",
-   "dates": "Dec. 13",
-   "times": "1-4pm",
-   "first": "2026-12-13",
-   "last": "2026-12-13",
-   "days": [
-    "2026-12-13"
-   ]
-  },
-  {
-   "title": "Toddler & Me: Cleaning Helpers",
-   "url": "https://www.mdsci.org/events/toddlerandme-cleaning-helpers/",
-   "type": "Special",
-   "dates": "Dec. 13",
-   "times": "10:15am-12:15pm",
-   "first": "2026-12-13",
-   "last": "2026-12-13",
-   "days": [
-    "2026-12-13"
-   ]
-  },
-  {
    "title": "Snow Days",
    "url": "https://www.mdsci.org/events/snow-days/",
    "type": "Special",
-   "dates": "Dec. 24, 26, 27, 28, 29",
+   "dates": "Dec. 24, 26, 27, 28, 29, 30",
    "times": "",
    "first": "2026-12-24",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "days": [
     "2026-12-24",
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ]
   },
   {
