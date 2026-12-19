@@ -1,36 +1,8 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "source": "https://www.mdsci.org/whats-happening/events/",
  "note": "Start times come from mdsci.org. Runtimes come from outside film listings; rows marked est are estimates.",
  "days": {
-  "2026-12-18": [
-   {
-    "title": "One World One Sky: Big Bird\u2019s Adventure",
-    "venue": "Planetarium",
-    "start": "12:30",
-    "dur": 25
-   },
-   {
-    "title": "Beavers",
-    "venue": "IMAX",
-    "start": "13:30",
-    "dur": 45,
-    "est": true
-   },
-   {
-    "title": "Live Sky",
-    "venue": "Planetarium",
-    "start": "13:30",
-    "dur": 35,
-    "est": true
-   },
-   {
-    "title": "Deep Sky",
-    "venue": "IMAX",
-    "start": "14:30",
-    "dur": 40
-   }
-  ],
   "2026-12-19": [
    {
     "title": "The Blue Angels 3D",
@@ -271,6 +243,7 @@
     "dur": 35,
     "est": true
    }
-  ]
+  ],
+  "2026-12-25": []
  }
 }
