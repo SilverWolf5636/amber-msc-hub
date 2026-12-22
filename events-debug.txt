@@ -1,5 +1,5 @@
-Events robot debug, 2026-12-21
-page bytes: 204571
+Events robot debug, 2026-12-22
+page bytes: 204619
 section markers: ['id="upcoming-adult-event"', 'id="upcoming-special-event"']
 event links: 22
 events kept: 4
