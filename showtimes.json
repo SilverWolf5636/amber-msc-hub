@@ -1,42 +1,8 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "source": "https://www.mdsci.org/whats-happening/events/",
  "note": "Start times come from mdsci.org. Runtimes come from outside film listings; rows marked est are estimates.",
  "days": {
-  "2026-12-23": [
-   {
-    "title": "One World One Sky: Big Bird\u2019s Adventure",
-    "venue": "Planetarium",
-    "start": "12:30",
-    "dur": 25
-   },
-   {
-    "title": "Penguins: A Love Story",
-    "venue": "IMAX",
-    "start": "13:30",
-    "dur": 40
-   },
-   {
-    "title": "Live Sky",
-    "venue": "Planetarium",
-    "start": "13:30",
-    "dur": 35,
-    "est": true
-   },
-   {
-    "title": "Wingsuit Flyers 3D",
-    "venue": "IMAX",
-    "start": "14:30",
-    "dur": 40
-   },
-   {
-    "title": "One Sky Project",
-    "venue": "Planetarium",
-    "start": "14:30",
-    "dur": 35,
-    "est": true
-   }
-  ],
   "2026-12-24": [
    {
     "title": "The Blue Angels 3D",
@@ -285,6 +251,80 @@
    }
   ],
   "2026-12-29": [
+   {
+    "title": "Colors of the Solar System",
+    "venue": "Planetarium",
+    "start": "11:00",
+    "dur": 35,
+    "est": true
+   },
+   {
+    "title": "Coral Sea",
+    "venue": "IMAX",
+    "start": "11:30",
+    "dur": 40
+   },
+   {
+    "title": "One World One Sky: Big Bird\u2019s Adventure",
+    "venue": "Planetarium",
+    "start": "11:30",
+    "dur": 25
+   },
+   {
+    "title": "The Blue Angels 3D",
+    "venue": "IMAX",
+    "start": "12:30",
+    "dur": 46
+   },
+   {
+    "title": "Colors of the Solar System",
+    "venue": "Planetarium",
+    "start": "12:30",
+    "dur": 35,
+    "est": true
+   },
+   {
+    "title": "Flight of the Butterflies 3D",
+    "venue": "IMAX",
+    "start": "13:30",
+    "dur": 45,
+    "est": true
+   },
+   {
+    "title": "Live Sky",
+    "venue": "Planetarium",
+    "start": "13:30",
+    "dur": 35,
+    "est": true
+   },
+   {
+    "title": "Deep Sky",
+    "venue": "IMAX",
+    "start": "14:30",
+    "dur": 40
+   },
+   {
+    "title": "Cruise the Cosmos",
+    "venue": "Planetarium",
+    "start": "14:30",
+    "dur": 35,
+    "est": true
+   },
+   {
+    "title": "Wingsuit Flyers 3D",
+    "venue": "IMAX",
+    "start": "15:30",
+    "dur": 40
+   },
+   {
+    "title": "One Sky Project",
+    "venue": "Planetarium",
+    "start": "15:30",
+    "dur": 35,
+    "est": true
+   }
+  ],
+  "2026-12-30": [
    {
     "title": "Colors of the Solar System",
     "venue": "Planetarium",
