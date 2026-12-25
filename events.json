@@ -1,29 +1,8 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "source": "https://www.mdsci.org/whats-happening/events/",
  "note": "Names, dates and times come from mdsci.org. Check before relying.",
  "events": [
-  {
-   "title": "Snow Days",
-   "url": "https://www.mdsci.org/events/snow-days/",
-   "type": "Special",
-   "dates": "Dec. 24, 26, 27, 28, 29, 30, 31; Jan. 1, 2, 3",
-   "times": "",
-   "first": "2026-12-24",
-   "last": "2027-01-03",
-   "days": [
-    "2026-12-24",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03"
-   ]
-  },
   {
    "title": "Midnight Noon",
    "url": "https://www.mdsci.org/events/midnight-noon/",
@@ -40,12 +19,13 @@
    "title": "Destroy the Fruitcake!",
    "url": "https://www.mdsci.org/events/destroy-the-fruitcake/",
    "type": "Special",
-   "dates": "Jan. 16",
-   "times": "1pm",
+   "dates": "Jan. 16, 24",
+   "times": "1-3:30pm and 1pm",
    "first": "2027-01-16",
-   "last": "2027-01-16",
+   "last": "2027-01-24",
    "days": [
-    "2027-01-16"
+    "2027-01-16",
+    "2027-01-24"
    ]
   },
   {
@@ -61,6 +41,31 @@
    ]
   },
   {
+   "title": "Ask Us Anything!",
+   "url": "https://www.mdsci.org/events/ask-us-anything/",
+   "type": "Special",
+   "dates": "Feb. 2, 9",
+   "times": "10:30am-1:30pm and 10:30am-12:30pm",
+   "first": "2027-02-02",
+   "last": "2027-02-09",
+   "days": [
+    "2027-02-02",
+    "2027-02-09"
+   ]
+  },
+  {
+   "title": "Homeschool Science Fair",
+   "url": "https://www.mdsci.org/events/homeschool-science-fair/",
+   "type": "Special",
+   "dates": "Feb. 9",
+   "times": "12:30-3:30pm",
+   "first": "2027-02-09",
+   "last": "2027-02-09",
+   "days": [
+    "2027-02-09"
+   ]
+  },
+  {
    "title": "Grown Up Field Trip: Cupid\u2019s Lab",
    "url": "https://www.mdsci.org/events/cupids-lab/",
    "type": "Adult",
@@ -70,6 +75,18 @@
    "last": "2027-02-12",
    "days": [
     "2027-02-12"
+   ]
+  },
+  {
+   "title": "Jedi Academy",
+   "url": "https://www.mdsci.org/events/jedi-academy/",
+   "type": "Special",
+   "dates": "Feb. 20",
+   "times": "12-4pm",
+   "first": "2027-02-20",
+   "last": "2027-02-20",
+   "days": [
+    "2027-02-20"
    ]
   }
  ]
