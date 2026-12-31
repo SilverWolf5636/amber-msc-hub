@@ -1,20 +1,8 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "https://www.mdsci.org/whats-happening/events/",
  "note": "Names, dates and times come from mdsci.org. Check before relying.",
  "events": [
-  {
-   "title": "Midnight Noon",
-   "url": "https://www.mdsci.org/events/midnight-noon/",
-   "type": "Special",
-   "dates": "Dec. 31",
-   "times": "10am-2pm",
-   "first": "2026-12-31",
-   "last": "2026-12-31",
-   "days": [
-    "2026-12-31"
-   ]
-  },
   {
    "title": "Destroy the Fruitcake!",
    "url": "https://www.mdsci.org/events/destroy-the-fruitcake/",
